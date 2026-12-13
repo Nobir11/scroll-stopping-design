@@ -1,0 +1,39 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node (if templates use a local renderer)
+node_modules/
+npm-debug.log*
+
+# Render outputs — generated creative does not belong in the skill repo
+output/
+renders/
+exports/
+*.tmp.png
+*.tmp.jpg
+
+# Local brand assets / client work — never commit
+client-assets/
+private/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
